@@ -1,3 +1,3 @@
+## 🔔 ISSUES LIST
 
-
-- Markdown 문법 [ISSUES#1](https://github.com/YuKyungNoh/SQL/issues/1)
+- Markdown 문법 [Issues_#1](https://github.com/YuKyungNoh/SQL/issues/1)
